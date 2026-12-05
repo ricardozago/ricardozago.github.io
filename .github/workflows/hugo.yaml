@@ -31,7 +31,9 @@ jobs:
           sudo dpkg -i ${{ runner.temp }}/hugo.deb
       - name: Install Dart Sass
         run: |
-          curl -sL "https://github.com/sass/dart-sass/releases/download/${DART_SASS_VERSION}/dart-sass-${DART_SASS_VERSION}-linux-x64.tar.gz" | sudo tar -xz -C /usr/local/bin --strip-components=1 dart-sass/sass
+          sudo mkdir -p /usr/local/opt
+          curl -sL "https://github.com/sass/dart-sass/releases/download/${DART_SASS_VERSION}/dart-sass-${DART_SASS_VERSION}-linux-x64.tar.gz" | sudo tar -xz -C /usr/local/opt
+          sudo ln -sf /usr/local/opt/dart-sass/sass /usr/local/bin/sass
       - name: Checkout
         uses: actions/checkout@v4
       - name: Setup Pages
