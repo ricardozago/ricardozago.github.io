@@ -28,9 +28,9 @@ params:
   # "auto" (use preference set by browser)
   # "dark" (dark background, light foreground)
   # "light" (light background, dark foreground) (default)
-  colorScheme: "light"
+  colorScheme: "auto"
   # Hide the toggle button, along with the associated vertical divider
-  hideColorSchemeToggle: true
+  hideColorSchemeToggle: false
   # Series see also post count
   katex: true
   maxSeeAlsoItems: 5
@@ -114,32 +114,62 @@ taxonomies:
 
 languages:
   pt-br:
-    label: ":brazil:"
+    languageName: ":brazil:"
+    weight: 1
+    title: "Ricardo Zago"
+    params:
+      author: "Ricardo Zago"
+      info: "Cientista de Dados | Pesquisador"
+      description: "Site pessoal de Ricardo Zago"
+      keywords: "blog,desenvolvedor,pessoal"
+    menu:
+      main:
+        - name: "BERTugues"
+          weight: 1
+          url: "/BERTugues/"
+        - name: "tsknn"
+          weight: 2
+          url: "/tsknn/"
+        - name: "Projetos"
+          weight: 3
+          url: "/projects/"
+        - name: "Aulas"
+          weight: 4
+          url: "/disciplinas/datascience/"
+        - name: "Publicações"
+          weight: 5
+          url: "/publicacoes/"
+        - name: "Sobre"
+          weight: 6
+          url: "/about/"
+  en:
+    languageName: ":us:"
+    weight: 2
     title: "Ricardo Zago"
     params:
       author: "Ricardo Zago"
       info: "Data Scientist | Researcher"
       description: "Ricardo Zago's personal website"
-      keywords: "blog,desenvolvedor,pessoal"
+      keywords: "blog,developer,personal"
     menu:
       main:
         - name: "BERTugues"
-          weight: 2
+          weight: 1
           url: "/BERTugues/"
         - name: "tsknn"
           weight: 2
           url: "/tsknn/"
         - name: "Projects"
-          weight: 2
+          weight: 3
           url: "/projects/"
         - name: "Lectures"
-          weight: 3
+          weight: 4
           url: "/disciplinas/datascience/"
         - name: "Publications"
-          weight: 4
+          weight: 5
           url: "/publicacoes/"
         - name: "About"
-          weight: 5
+          weight: 6
           url: "/about/"
 
 pagination:
