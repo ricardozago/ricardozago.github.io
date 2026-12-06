@@ -129,6 +129,9 @@ languages:
         - name: "tsknn"
           weight: 2
           url: "/tsknn/"
+        - name: "Projects"
+          weight: 2
+          url: "/projects/"
         - name: "Lectures"
           weight: 3
           url: "/disciplinas/datascience/"
