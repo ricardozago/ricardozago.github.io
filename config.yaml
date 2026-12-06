@@ -100,6 +100,10 @@ params:
       icon: "fa-brands fa-goodreads fa-2x"
       weight: 7
       url: "https://www.goodreads.com/ricardoz"
+    - name: "Buy Me a Coffee"
+      icon: "fa-solid fa-mug-hot fa-2x"
+      weight: 8
+      url: "https://buymeacoffee.com/ricardoz"
 
 
 taxonomies:
